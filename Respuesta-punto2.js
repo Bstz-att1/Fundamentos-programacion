@@ -1,0 +1,6 @@
+let base = parseInt(prompt("Ingrese la base del rectángulo:"));
+let altura = parseInt(prompt("Ingrese la altura del rectángulo:"));
+
+let area = base * altura;
+
+alert("El área del rectángulo es: " + area);
